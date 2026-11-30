@@ -27,7 +27,7 @@
 
     <properties>
         <connector.name>file</connector.name>
-        <commons.vfs.version>2.10.0-wso2v10-SNAPSHOT</commons.vfs.version>
+        <commons.vfs.version>2.10.0-wso2v10</commons.vfs.version>
         <integration.base.version>1.0.2</integration.base.version>
         <product.ei.version>6.1.1</product.ei.version>
         <carbon.kernel.version>4.4.17</carbon.kernel.version>
@@ -42,7 +42,7 @@
         <bouncycastle.version>1.55</bouncycastle.version>
         <rampart.apache.version>1.6.1-wso2v18</rampart.apache.version>
         <rampart.wso2.version>1.6.1.wso2v18</rampart.wso2.version>
-        <connector.core.version>0.9.6</connector.core.version>
+        <connector.core.version>1.0.0</connector.core.version>
         <skip-tests>false</skip-tests>
         <hierynomus.smbj.version>0.14.0.wso2v2</hierynomus.smbj.version>
         <excluded.test.groups>testbuild</excluded.test.groups>
